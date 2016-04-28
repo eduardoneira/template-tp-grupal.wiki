@@ -1,5 +1,4 @@
 ### Respecto el diseño del motor
-Para la resolución de esta iteración del TP Grupal se plantearon 2 diseños distintos, el primero ([Branch Testing](https://github.com/eduardoneira/template-tp-grupal/tree/testing)) consistía en juegos basados en estados. El problema que se vió en esto es que por cada estado se redefinia cada comando.
+Para la resolución de esta iteración del TP Grupal se plantearon 2 diseños distintos, el primero ([Branch Testing](https://github.com/eduardoneira/template-tp-grupal/tree/testing)) consistía en juegos basados en estados. El problema que se vió en esto es que por cada estado se redefinia cada comando. Este diseño se dejó de lado ya que parecía que iba a ser poco escalable para las siguientes iteraciones.
 
-Para el segundo diseño ([Branch Testing2](https://github.com/eduardoneira/template-tp-grupal/tree/testing2)) se aplicó una solución mas orientada a objetos, donde estos interactúan entre si mediante Actions. 2
-Los objetos también podrán tener Abilities, como poder tener hijos o padres, y distintas funciones de control.
+Para el segundo diseño ([Branch Testing2](https://github.com/eduardoneira/template-tp-grupal/tree/testing2)) se aplicó una solución mas orientada a objetos, donde estos interactúan entre si mediante Actions. Estas Actions podrán ser activas (Pick, Move) o pasivas (BeMoved, BeOpened). Estas actions extenderán un Handler de las mismas. 2 Los objetos también podrán tener Abilities, como poder tener hijos o padres, y distintas funciones de control.
