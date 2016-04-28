@@ -1,1 +1,1 @@
-i
+Para la resolución de esta iteración del TP Grupal se plantearon 2 diseños distintos, el primero ([Branch Testing](https://github.com/eduardoneira/template-tp-grupal/tree/testing) consistía en juegos basados en estados, 
