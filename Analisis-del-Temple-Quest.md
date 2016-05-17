@@ -21,8 +21,8 @@ Finalmente las win or loose conditions se modelarían con ifs entre los objetos 
 
 Loose:
 
-``if (poisoned.isTrue() or !arqueologo.contains(discoLlave)) and exit.contains(player)
+`if (poisoned.isTrue() or !arqueologo.contains(discoLlave)) and exit.contains(player)`
 
 Win:
 
-``if (!poisoned.isTrue() and arqueologo.contains(discoLlave)) and exit.contains(player)
+`if (!poisoned.isTrue() and arqueologo.contains(discoLlave)) and exit.contains(player)`
