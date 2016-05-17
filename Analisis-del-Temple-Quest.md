@@ -11,6 +11,9 @@ Para abrir la segunda puerta con el disco, se puede hacer que ese disco de mas a
 El arqueólogo podría ser igual que el ladron solo que en vez de tomar todo toma solo el disco si le hablamos, o incluso se podría separar en dos la accion para que al hablarle informe al jugador que le puede dar el disco con la accion “give”, y el jugador puede elegir hacerlo o no (Give extendería a Move al igual que Pick, Take, Leave o cualquier accion que mueve objetos de un lugar a otro).
 Finalmente las win or loose conditions se modelarían con ifs entre los objetos del dominio del juego igual que en treasure hunt o cualquier otro.
 Loose:
+
 ``if (poisoned.isTrue() or !arqueologo.contains(discoLlave)) and exit.contains(player)
+
 Win:
+
 ``if (!poisoned.isTrue() and arqueologo.contains(discoLlave)) and exit.contains(player)
